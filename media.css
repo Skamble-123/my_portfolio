@@ -1,0 +1,307 @@
+@media  screen and (min-width: 900px) and (max-width:1230px) {
+    .body{
+        overflow: hidden;
+    }
+    .bar {
+        display: none;
+    }
+    .logo{
+         margin-right: 300px;
+    }
+    ul a{
+         margin-right: 20px;
+         
+    }
+
+    .container1{
+    height: 300px;
+    width: 50%;  
+    }
+
+    .container-content{
+    
+     margin-left: 10px;
+}
+
+.container2{
+   height: 300px;
+   width: 35%;  
+}
+  .container-content h4{
+    width: 27%;
+  }
+
+  .skills{
+    
+   
+  }
+  .box{
+     width: 30%;
+     
+    
+  }
+  .html-logo{
+       
+ }
+
+ .mobile{
+    width: 25%;
+ }
+}
+
+@media screen and (min-width:600px) and (max-width:900px){
+    
+    .logo{
+         margin-right: 300px;
+    }
+    ul{
+        display: none;
+    }
+    
+    .about{
+        flex-direction: column-reverse;
+        
+        align-items: center;
+    }
+    .container2{
+        width: 80%;
+        height: 300px;
+        
+    }
+    .photo{
+        width: 70%;
+        height: 300px;
+        background-size: cover;
+        
+    }
+    .container1{
+        width: 80%;
+    }
+    .container-content h4{
+        width: 28%;
+    }
+    .skills{
+    display: grid;
+    grid-template-columns: 40% 40%;
+    height: 600px;
+    }
+
+    .html-logo{
+        margin-left: 50px;
+    }
+    .box{
+        width: 100%;
+        
+    
+    }
+    .about-img{
+        height: 300px;
+        width: 40%;
+    }
+    .mobile{
+        width: 35%;
+       height: 90px;
+       
+       
+    }
+    .mobile i{
+    background-color: white;
+    font-size: 14px;
+    color: red;
+    
+}
+.mobile span{
+    font-size: 16px;
+    padding: 2px;
+}
+.dropdown-content{
+    width: 170px;
+}
+
+}
+@media  screen and (min-width:300px) and (max-width:600px) {
+    .body{
+        overflow: hidden;
+    }
+    
+
+    ul {
+         display:none ;
+         position: absolute;
+         top: 80px;
+         left: 0px;
+         
+         min-width: 160px;
+    }
+
+   
+    .logo{
+        margin-right: 100px;
+    }
+    .about{
+        display: flex;
+        flex-direction: column-reverse;
+    }
+    .container2{
+        width: 100%;
+    }
+    .container1{
+        width: 100%;
+    }
+
+    .container-content{
+     margin-top: 70px;
+     
+}
+.container-content span{
+    color: orange;
+    font-size: 10px;
+    
+    
+}
+.container-content h1{
+     
+     font-size: 30px;
+     
+      
+     
+}
+.container-content p{
+    font-size: 12px;
+    
+    
+}
+.container-content h4{
+    font-size: 12px;
+    margin-top: 30px;
+    width: 30%;
+    padding: 5px;
+    text-align: center;
+    
+}
+
+
+.skills{
+    flex-direction: column;
+    margin-top: 20px;
+    
+    align-items: center;
+    height: 1000px;
+    
+}
+
+.skills-section h2{
+    padding: 10px;
+
+}
+.box{
+     
+     width: 80%;
+     padding-top: 10px;
+     
+     
+   
+     
+}
+
+.html-logo{
+    margin-top: 15px;
+    margin-left: 70px;
+    
+    
+}
+
+
+.projects{
+    flex-direction: column;
+    align-items: center;
+
+}
+
+.project-content{
+     height: 370px;
+     width: 90%;
+     margin-top: 30px;
+}
+
+
+
+.about-section{
+    flex-direction: column;
+    gap: 20px;
+    padding-top: 5px;
+    height: 600px;
+    align-items: center;
+    
+    
+}
+.about-img{
+    background-image: url(photo4.jpg);
+    background-size: cover;
+   
+    height: 300px;
+    width: 80%;
+    
+    
+}
+.about-info{
+    
+    margin-top: 20px;
+    width: 80%;
+    
+    text-align: center;
+}
+
+.about-info p{
+    
+  display:none;   
+}
+
+
+
+
+
+.contact{
+    height: 300px;
+    width: 100%;
+    flex-direction: column;
+    align-items: center;
+}
+.contact-section h1{
+    text-align: center;
+    margin-top: 40px;
+}
+.mobile{
+    height: 60px;
+    width: 80%;
+    
+    margin-top: 0px;
+    padding-top: 10px;
+    padding-left: 25px;
+    
+    
+}
+
+
+.mobile i{
+    
+    font-size: 25px;
+    color: red;
+    
+}
+.mobile span{
+    font-size: 18px;
+    padding: 5px;
+}
+}
+
+@media  screen and (min-width:1230px){
+    
+    .mobile{
+        width: 25%;
+    }
+    .bar{
+        display: none;
+    }
+    
+}
